@@ -15,7 +15,6 @@ image: "espana.png"
 ::: callout-important
 Elecciones generales en España 2026
 
-
 Gráfico realizado con POSIT en editor Positron: con #ggplot2 y múltiples librerías. 
 
 Tras las elecciones generales del 29 de noviembre de 2026 (29N), el Partido Popular de Alberto Núñez Feijóo se impuso como fuerza más votada, con alrededor del 32,5 % de los votos y 132 escaños.
