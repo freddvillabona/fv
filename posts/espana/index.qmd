@@ -13,7 +13,14 @@ image: "espana.png"
 ---
 
 ::: callout-important
+Elecciones generales en España 2026
 
+
+Gráfico realizado con POSIT en editor Positron: con #ggplot2 y múltiples librerías. 
+
+Tras las elecciones generales del 29 de noviembre de 2026 (29N), el Partido Popular de Alberto Núñez Feijóo se impuso como fuerza más votada, con alrededor del 32,5 % de los votos y 132 escaños.
+
+El PSOE de Pedro Sánchez quedó segundo (cerca del 28,9 % y 116 escaños), mientras que Vox de Santiago Abascal logró su mejor resultado histórico con cerca del 16 % y 52 escaños. Juntos, PP y Vox superan holgadamente la mayoría absoluta (184 escaños frente a los 176 necesarios), lo que abre la puerta a un gobierno de la derecha tras ocho años de ejecutivos socialistas. La participación superó el 79 %, una de las más altas de las últimas décadas. Sánchez anunció su dimisión como secretario general del PSOE y se abren ahora las negociaciones para la investidura, con Vox en posición de exigir condiciones programáticas.
 :::
 
 ```{undefined}
