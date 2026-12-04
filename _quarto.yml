@@ -18,9 +18,9 @@ website:
   google-analytics: "G-DSTHFZLFYC"
   title: "|>"
   navbar:
-      logo: files/logo.png
-      background: "#09213e"
-      right:
+    logo: files/logo.png
+    background: "#09213e"
+    right:
       - href: index.qmd
         text: 🏠 Home
       - programandoenr.qmd
@@ -39,6 +39,10 @@ website:
       Acknowledgements to Melissa De Sousa, Nicola Rennie, Hadley Wickham & Yan Holtz | FV-2026
 
 format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
   html-lumo:
     embed-resources: true
     theme: cosmo
