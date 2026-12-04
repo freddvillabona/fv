@@ -6,7 +6,7 @@ subtitle: "Working as a Data Scientist on Fiverr. <br>Cybersecurity at Fiverr.<b
   |> May all dreams come true! 🤍<br>🗺 Mérida, Venezuela"
 format:
   lumo-html: 
-    logo: "a.jpg"                                         # Logo de la page 
+    logo: "a.jpg"                                         # Logo de la pages 
     primary-color: "#2a45b0"
     self-contained: true
     is-particlejs-enabled: true                           # Optional: display 
