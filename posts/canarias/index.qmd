@@ -8,7 +8,7 @@ execute:
 title: "Altura media del matorral en Canarias"
 author: "FV"
 date: "2026-11-18"
-categories: [code, analysis]
+categories: [code, analysis, map]
 image: "canarias.jpg"
 ---
 
