@@ -5636,40 +5636,30 @@ window.Quarto = {
 };
 </script>
 
-<style type="text/css">hr {
-margin-left: auto;
-margin-right: auto;
-width: 50%;
+<style type="text/css">
+#quarto-header .navbar {
+display: flex !important;
+flex-wrap: nowrap !important;
+align-items: center !important;
 }
 
-header nav a,
-#quarto-header nav a,
-.navbar a.nav-link {
+#quarto-header .navbar-nav a.nav-link {
 border: 1px solid rgba(255, 255, 255, 0.35) !important;
 border-radius: 6px !important;
 padding: 5px 12px !important;
 margin: 0 4px !important;
-display: inline-block !important;
+display: inline-flex !important;
+align-items: center !important;
+gap: 6px !important;
 transition: all 0.2s ease-in-out !important;
 }
 
-#quarto-header .navbar-brand,
-header nav a.navbar-brand {
-border: none !important;
-padding: 0 !important;
-}
-
-header nav a:hover,
-#quarto-header nav a:hover,
-.navbar a.nav-link:hover {
+#quarto-header .navbar-nav a.nav-link:hover {
 background-color: #1e4d8c !important;
 border-color: #ffffff !important;
 color: #ffffff !important;
 }
-
-header nav a.active,
-#quarto-header nav a.active,
-.navbar a.nav-link.active {
+#quarto-header .navbar-nav a.nav-link.active {
 background-color: #2563eb !important;
 border-color: #93c5fd !important;
 color: #ffffff !important;
