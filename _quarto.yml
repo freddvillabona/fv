@@ -17,6 +17,7 @@ website:
   favicon: files/logo.jpg
   google-analytics: "G-DSTHFZLFYC"
   title: "|>"
+  search: true 
   navbar:
     logo: files/logo.png
     background: "#09213e"

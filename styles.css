@@ -1,12 +1,46 @@
-/* Fuerza a que el contenedor del menú y la lupa estén en una misma línea */
-#quarto-header .navbar {
+/* Centrado de líneas divisorias */
+hr {
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+/* Fuerza a que toda la barra superior sea una sola fila horizontal */
+header nav,
+#quarto-header .navbar,
+#quarto-header .navbar-container {
   display: flex !important;
+  flex-direction: row !important;
   flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+}
+
+/* Mantiene los botones agrupados a la derecha, justo antes de la lupa */
+header .navbar-collapse,
+#quarto-header .navbar-collapse {
+  display: flex !important;
+  flex-basis: auto !important;
+  flex-grow: 0 !important;
+  margin-left: auto !important;
   align-items: center !important;
 }
 
-/* Estilo uniforme de los botones en ambas páginas */
-#quarto-header .navbar-nav a.nav-link {
+/* Alinea la lupa en la misma línea después de los botones */
+#quarto-search,
+header .quarto-navbar-tools {
+  display: inline-flex !important;
+  align-items: center !important;
+  margin-left: 8px !important;
+  order: 2 !important;
+  position: static !important;
+}
+
+/* Estilo uniforme de los botones en ambas páginas (Estándar + Lumo) */
+#quarto-header .navbar-nav a.nav-link,
+header nav a.nav-link,
+header .navbar-nav a {
   border: 1px solid rgba(255, 255, 255, 0.35) !important;
   border-radius: 6px !important;
   padding: 5px 12px !important;
@@ -14,19 +48,35 @@
   display: inline-flex !important;
   align-items: center !important;
   gap: 6px !important;
+  text-decoration: none !important;
   transition: all 0.2s ease-in-out !important;
 }
 
-/* Hover y botón activo */
-#quarto-header .navbar-nav a.nav-link:hover {
+/* Evita borde de botón en el logo/título izquierdo */
+#quarto-header a.navbar-brand,
+header a.navbar-brand {
+  border: none !important;
+  padding: 0 !important;
+}
+
+/* Resaltado al pasar el cursor (hover) */
+#quarto-header .navbar-nav a.nav-link:hover,
+header nav a.nav-link:hover,
+header .navbar-nav a:hover {
   background-color: #1e4d8c !important;
   border-color: #ffffff !important;
   color: #ffffff !important;
 }
 
-#quarto-header .navbar-nav a.nav-link.active {
+/* Resaltado de la página activa */
+#quarto-header .navbar-nav a.nav-link.active,
+header nav a.nav-link.active,
+header .navbar-nav a.active {
   background-color: #2563eb !important;
   border-color: #93c5fd !important;
   color: #ffffff !important;
   font-weight: bold !important;
 }
+
+
+###

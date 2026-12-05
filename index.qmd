@@ -1,37 +1,38 @@
 ---
 title: "&nbsp;&nbsp;<br> &nbsp;&nbsp;Fredd Villabona"
 subtitle: "Working as a Data Scientist on Fiverr. <br>Cybersecurity at Fiverr.<br>
-  [Resume](https://google.com) | [ProgramandoenR](https://freddyvillabona.github.io/fv/programandoenr.html) | R Views<br>
-  Syndicated on [R-Bloggers](https://www.r-bloggers.com/2024/04/how-to-install-ggplot2-in-r-a-comprehensive-guide/) & R Weekly<br>
+  [Resume](https://google.com) | [ProgramandoenR](https://github.io) | R Views<br>
+  Syndicated on [R-Bloggers](https://r-bloggers.com) & R Weekly<br>
   |> May all dreams come true! 🤍<br>🗺 Mérida, Venezuela"
 format:
-  lumo-html: 
-    logo: "a.jpg"                                         # Logo de la pages 
+  lumo-html:
+    css: styles.css
+    logo: "a.jpg"
     primary-color: "#2a45b0"
     self-contained: true
-    is-particlejs-enabled: true                           # Optional: display 
+    is-particlejs-enabled: true
 about:
-    template: jolla
-    links:
+  template: jolla
+  links:
     - icon: instagram
       text: freddvillabona
-      href: https://instagram.com/freddvillabona
+      href: https://instagram.com
       
     - icon: instagram
       text: programandoenr
-      href: https://instagram.com/programandoenr
+      href: https://instagram.com
       
     - icon: twitter
-      href: https://twitter.com/freddvillabona
+      href: https://twitter.com
       
     - icon: facebook
-      href: https://facebook.com/programandoenr
+      href: https://facebook.com
       
     - icon: github
-      href: https://freddyvillabona.github.io/fv/
+      href: https://github.io
       
     - icon: telegram
-      href: https://t.me/programandoinr
+      href: https://t.me
       
     - text: Email
       href: mailto:freddyvillabonac@gmail.com
@@ -40,8 +41,8 @@ about:
       href: mailto:programandoenr@gmail.com
 
     - text: linKedin
-      href: https://www.linkedin.com/in/freddvillabona/
+      href: https://linkedin.com
       
     - text: Bluesky
-      href: https://bsky.app/profile/freddvillabona.bsky.social
+      href: https://bsky.app
 ---

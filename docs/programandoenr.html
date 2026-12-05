@@ -5637,13 +5637,44 @@ window.Quarto = {
 </script>
 
 <style type="text/css">
-#quarto-header .navbar {
+hr {
+margin-left: auto;
+margin-right: auto;
+width: 50%;
+}
+
+header nav,
+#quarto-header .navbar,
+#quarto-header .navbar-container {
 display: flex !important;
+flex-direction: row !important;
 flex-wrap: nowrap !important;
+align-items: center !important;
+justify-content: space-between !important;
+width: 100% !important;
+}
+
+header .navbar-collapse,
+#quarto-header .navbar-collapse {
+display: flex !important;
+flex-basis: auto !important;
+flex-grow: 0 !important;
+margin-left: auto !important;
 align-items: center !important;
 }
 
-#quarto-header .navbar-nav a.nav-link {
+#quarto-search,
+header .quarto-navbar-tools {
+display: inline-flex !important;
+align-items: center !important;
+margin-left: 8px !important;
+order: 2 !important;
+position: static !important;
+}
+
+#quarto-header .navbar-nav a.nav-link,
+header nav a.nav-link,
+header .navbar-nav a {
 border: 1px solid rgba(255, 255, 255, 0.35) !important;
 border-radius: 6px !important;
 padding: 5px 12px !important;
@@ -5651,21 +5682,33 @@ margin: 0 4px !important;
 display: inline-flex !important;
 align-items: center !important;
 gap: 6px !important;
+text-decoration: none !important;
 transition: all 0.2s ease-in-out !important;
 }
 
-#quarto-header .navbar-nav a.nav-link:hover {
+#quarto-header a.navbar-brand,
+header a.navbar-brand {
+border: none !important;
+padding: 0 !important;
+}
+
+#quarto-header .navbar-nav a.nav-link:hover,
+header nav a.nav-link:hover,
+header .navbar-nav a:hover {
 background-color: #1e4d8c !important;
 border-color: #ffffff !important;
 color: #ffffff !important;
 }
-#quarto-header .navbar-nav a.nav-link.active {
+
+#quarto-header .navbar-nav a.nav-link.active,
+header nav a.nav-link.active,
+header .navbar-nav a.active {
 background-color: #2563eb !important;
 border-color: #93c5fd !important;
 color: #ffffff !important;
 font-weight: bold !important;
 }
-</style>
+###</style>
 </head>
 
 <body class="nav-fixed quarto-light">
