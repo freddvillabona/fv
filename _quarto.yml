@@ -24,10 +24,10 @@ website:
       - href: index.qmd
         text: 🏠 Home
       - programandoenr.qmd
-#      - intrusionsystems.qmd
-#      - ca.qmd
-#      - notes.qmd
-#      - book.qmd
+##      - intrusionsystems.qmd
+##      - ca.qmd
+##      - notes.qmd
+##      - book.qmd
 
 #page-footer: "Built with Quarto - 2025"
 
