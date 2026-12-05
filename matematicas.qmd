@@ -14,7 +14,21 @@ format:
 
 Tortugas con matematicas
 
+```{r}
+
+```
+
 ```{=html}
-<iframe src="https://instagram.com" width="400" height="480" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+<div style="display: flex; justify-content: center; margin: 20px 0;">
+  <iframe 
+    src="https://instagram.com" 
+    width="400" 
+    height="580" 
+    frameborder="0" 
+    scrolling="no" 
+    allowtransparency="true"
+    style="border: 1px solid #dbdbdb; border-radius: 3px; max-width: 540px; width: 100%;">
+  </iframe>
+</div>
 ```
 
