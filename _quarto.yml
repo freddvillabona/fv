@@ -25,7 +25,7 @@ website:
       - href: index.qmd
         text: 🏠 Home
       - programandoenr.qmd
-##      - intrusionsystems.qmd
+      - matematicas.qmd
 ##      - ca.qmd
 ##      - notes.qmd
 ##      - book.qmd

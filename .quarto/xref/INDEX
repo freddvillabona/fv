@@ -501,5 +501,11 @@
   },
   "posts/espana/index.qmd": {
     "index.html": "186187f4"
+  },
+  "matematicas.qmd": {
+    "matematicas.html": "1a1a325c"
+  },
+  "matematicas/tortugas/index.qmd": {
+    "index.html": "7404bd41"
   }
 }
