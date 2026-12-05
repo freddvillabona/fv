@@ -1,13 +1,20 @@
 ---
-title: "Matematicas"
-listing:
-  contents: matematicas
-  sort: "date desc"
-  type: default
-  categories: true
-  sort-ui: false
-  filter-ui: false
-page-layout: full
-title-block-banner: true
-format: html-lumo
+execute:
+  message: false
+  warning: false
+  fig-show: no
+title: "Tortugas"
+author: "FV"
+date: "2026-12-05"
+categories: [mat, data]
+format:
+  html:
+    embed-resources: false
 ---
+
+Tortugas con matematicas
+
+```{=html}
+<iframe src="https://instagram.com" width="400" height="480" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+```
+
