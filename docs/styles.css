@@ -5,78 +5,101 @@ hr {
   width: 50%;
 }
 
-/* Fuerza a que toda la barra superior sea una sola fila horizontal */
-header nav,
-#quarto-header .navbar,
-#quarto-header .navbar-container {
-  display: flex !important;
-  flex-direction: row !important;
-  flex-wrap: nowrap !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  width: 100% !important;
+/* ====== LAYOUT DE LA BARRA: solo escritorio ====== */
+@media (min-width: 992px) {
+
+  /* Una sola fila, todo centrado verticalmente */
+  header nav,
+  #quarto-header .navbar,
+  #quarto-header .navbar-container {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+  }
+
+  /* Botones agrupados a la derecha */
+  header .navbar-collapse,
+  #quarto-header .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto !important;
+    flex-grow: 0 !important;
+    margin-left: auto !important;
+    align-items: center !important;
+  }
+
+  /* Lupa en la misma línea, después de los botones */
+  #quarto-search,
+  header .quarto-navbar-tools {
+    display: inline-flex !important;
+    margin-left: 8px !important;
+    order: 2 !important;
+    position: static !important;
+  }
+
+  /* Quita desfases verticales que empujan el menú hacia abajo */
+  header .navbar-collapse,
+  header .navbar-nav,
+  header .navbar-nav .nav-item,
+  header .quarto-navbar-tools,
+  #quarto-search {
+    align-self: center !important;
+    align-items: center !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  header .navbar-nav a.nav-link,
+  #quarto-header .navbar-nav a.nav-link {
+    margin: 0 4px !important; /* solo margen horizontal */
+  }
 }
 
-/* Mantiene los botones agrupados a la derecha, justo antes de la lupa */
-header .navbar-collapse,
-#quarto-header .navbar-collapse {
-  display: flex !important;
-  flex-basis: auto !important;
-  flex-grow: 0 !important;
-  margin-left: auto !important;
-  align-items: center !important;
-}
-
-/* Alinea la lupa en la misma línea después de los botones */
-#quarto-search,
-header .quarto-navbar-tools {
-  display: inline-flex !important;
-  align-items: center !important;
-  margin-left: 8px !important;
-  order: 2 !important;
-  position: static !important;
-}
-
-/* Estilo uniforme de los botones en ambas páginas (Estándar + Lumo) */
+/* ====== ESTILO DE BOTONES: todas las pantallas ====== */
 #quarto-header .navbar-nav a.nav-link,
 header nav a.nav-link,
 header .navbar-nav a {
-  border: 1px solid rgba(255, 255, 255, 0.35) !important;
-  border-radius: 6px !important;
-  padding: 5px 12px !important;
-  margin: 0 4px !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 6px !important;
-  text-decoration: none !important;
-  transition: all 0.2s ease-in-out !important;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 6px;
+  padding: 5px 12px;
+  margin: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
 }
 
-/* Evita borde de botón en el logo/título izquierdo */
+/* Sin borde en el logo/título izquierdo */
 #quarto-header a.navbar-brand,
 header a.navbar-brand {
-  border: none !important;
-  padding: 0 !important;
+  border: none;
+  padding: 0;
 }
 
-/* Resaltado al pasar el cursor (hover) */
+/* Hover */
 #quarto-header .navbar-nav a.nav-link:hover,
 header nav a.nav-link:hover,
 header .navbar-nav a:hover {
-  background-color: #1e4d8c !important;
-  border-color: #ffffff !important;
-  color: #ffffff !important;
+  background-color: #1e4d8c;
+  border-color: #ffffff;
+  color: #ffffff;
 }
 
-/* Resaltado de la página activa */
+/* Página activa */
 #quarto-header .navbar-nav a.nav-link.active,
 header nav a.nav-link.active,
 header .navbar-nav a.active {
-  background-color: #2563eb !important;
-  border-color: #93c5fd !important;
-  color: #ffffff !important;
-  font-weight: bold !important;
+  background-color: #2563eb;
+  border-color: #93c5fd;
+  color: #ffffff;
+  font-weight: bold;
 }
 
 
-###
+
+

@@ -5643,6 +5643,8 @@ margin-right: auto;
 width: 50%;
 }
 
+@media (min-width: 992px) {
+
 header nav,
 #quarto-header .navbar,
 #quarto-header .navbar-container {
@@ -5666,49 +5668,66 @@ align-items: center !important;
 #quarto-search,
 header .quarto-navbar-tools {
 display: inline-flex !important;
-align-items: center !important;
 margin-left: 8px !important;
 order: 2 !important;
 position: static !important;
 }
 
+header .navbar-collapse,
+header .navbar-nav,
+header .navbar-nav .nav-item,
+header .quarto-navbar-tools,
+#quarto-search {
+align-self: center !important;
+align-items: center !important;
+margin-top: 0 !important;
+margin-bottom: 0 !important;
+padding-top: 0 !important;
+padding-bottom: 0 !important;
+}
+header .navbar-nav a.nav-link,
+#quarto-header .navbar-nav a.nav-link {
+margin: 0 4px !important; 
+}
+}
+
 #quarto-header .navbar-nav a.nav-link,
 header nav a.nav-link,
 header .navbar-nav a {
-border: 1px solid rgba(255, 255, 255, 0.35) !important;
-border-radius: 6px !important;
-padding: 5px 12px !important;
-margin: 0 4px !important;
-display: inline-flex !important;
-align-items: center !important;
-gap: 6px !important;
-text-decoration: none !important;
-transition: all 0.2s ease-in-out !important;
+border: 1px solid rgba(255, 255, 255, 0.35);
+border-radius: 6px;
+padding: 5px 12px;
+margin: 4px;
+display: inline-flex;
+align-items: center;
+gap: 6px;
+text-decoration: none;
+transition: all 0.2s ease-in-out;
 }
 
 #quarto-header a.navbar-brand,
 header a.navbar-brand {
-border: none !important;
-padding: 0 !important;
+border: none;
+padding: 0;
 }
 
 #quarto-header .navbar-nav a.nav-link:hover,
 header nav a.nav-link:hover,
 header .navbar-nav a:hover {
-background-color: #1e4d8c !important;
-border-color: #ffffff !important;
-color: #ffffff !important;
+background-color: #1e4d8c;
+border-color: #ffffff;
+color: #ffffff;
 }
 
 #quarto-header .navbar-nav a.nav-link.active,
 header nav a.nav-link.active,
 header .navbar-nav a.active {
-background-color: #2563eb !important;
-border-color: #93c5fd !important;
-color: #ffffff !important;
-font-weight: bold !important;
+background-color: #2563eb;
+border-color: #93c5fd;
+color: #ffffff;
+font-weight: bold;
 }
-###</style>
+</style>
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -5801,7 +5820,7 @@ font-weight: bold !important;
 
 </div>
 <div class="delink listing-description"><a href="./posts/espana/index.html" class="no-external">
-<span class="header-keyword">Author: </span>FV
+Elecciones generales en España 2026
 </a></div>
 </div>
 <div class="metadata">
