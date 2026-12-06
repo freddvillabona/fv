@@ -1,0 +1,38 @@
+---
+execute:
+  message: false
+  warning: false
+  fig-show: no
+title: "Terremotos en Venezuela 🇻🇪"
+author: "FV"
+date: "2026-06-24"
+categories: [data, map]
+format:
+  html:
+    embed-resources: false
+---
+
+🇻🇪 Doblete sísmico que sacudió Venezuela: dos terremotos consecutivos (Mw 7.2 y Mw 7.5), separados por unos 39 segundos, que afectaron la zona norte del país.
+
+Por qué provocó tantos daños
+
+De acuerdo a físicos, geólogos y expertos en sismología, los dos terremotos consecutivos que afectaron la zona norte del país caribeño, y que estuvieron separados por tan solo 39 segundos, configurarían lo que se conoce como "doblete sísmico".
+
+Este fenómeno es especialmente inusual.
+
+El segundo sismo fue aproximadamente tres veces más potente que el primero y es muy probable que el sismo de magnitud 7,2 haya desencadenado el de magnitud 7,5.
+
+Según varias fuentes se tienen estos datos hasta los momentos, incluye personas y animales, posiblemente son más… Información: El Universal
+
+```{=html}
+<div style="display: flex; justify-content: center; margin: 20px 0;">
+  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DaOZN8mkiMv/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin:1px; max-width:540px; min-width:326px; padding:0; width:calc(100% - 2px);">
+    <div style="padding:16px;">
+      <a href="https://www.instagram.com/p/DaOZN8mkiMv/" target="_blank" rel="noopener">
+        Ver esta publicación en Instagram (@programandoenr)
+      </a>
+    </div>
+  </blockquote>
+  <script async src="https://www.instagram.com/embed.js"></script>
+</div>
+```
