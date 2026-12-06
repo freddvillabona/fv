@@ -12,13 +12,11 @@ image: "vinos.jpg"
 
 El objetivo es extraer información útil a partir de un análisis estadístico para este marco de datos.
 
-El archivo VINOS.csv recopila datos sobre el precio de venta y otras
-características de una muestra aleatoria de 6496 tipos diferentes de vinos
-de la D.O de Utiel-Requena, Comunidad Valenciana, España.
+El archivo VINOS.csv recopila datos sobre el precio de venta y otras características de una muestra aleatoria de 6496 tipos diferentes de vinos de la D.O de Utiel-Requena, Comunidad Valenciana, España.
 
 ## 1.- Calidad del vino
 
-Se cargan las librerías: 
+Se cargan las librerías:
 
 ```{r}
 library(dplyr)
@@ -46,14 +44,13 @@ vinos <- read.csv2("VINOS.csv")
 
 Se verifica previamente la información básica de los datos (tipo de variables y la dimensión):
 
-
 ```{r}
 str(vinos)
 ```
 
 - PH, Sulfatos, Alcohol, Tobalidad y Precio, son variables numericas.
 - X y Calidad son variables de tipo entero.
-- Tipo, variable de tipo char. 
+- Tipo, variable de tipo char.
 
 Se ejecuta la instrucción "summary" para conocer algunos valores estadísticos:
 
@@ -80,7 +77,7 @@ Se traza un gráfico de barras:
 
 ```
 
-Entre los valores 5 y 6 se encuentra la mayor concentración de la calidad de los vinos, con una mediana de 6 y con frecuencias superior a 1500. 
+Entre los valores 5 y 6 se encuentra la mayor concentración de la calidad de los vinos, con una mediana de 6 y con frecuencias superior a 1500.
 
 Tabla de frecuencias (Calidad de vinos):
 
@@ -92,7 +89,6 @@ calidad
 
 Se seleccionan las variables Tipo y Calidad en un marco de datos de nombre calidad_t con la finalidad de hacer una tabla de frecuencias usando la función table().
 
-
 ```{r}
 calidad_t <- select(vinos, Tipo, Calidad)
 calidad_t <- table(calidad_t)
@@ -100,9 +96,7 @@ calidad_t <- as.data.frame(calidad_t)
 calidad_t
 ```
 
-
 Se seleccionan las variables Tonalidad y Calidad en un marco de datos de nombre calidad_tt con la finalidad de obtener otra tabla de frecuencias.
-
 
 ```{r}
 calidad_tt <- select(vinos, Tonalidad, Calidad)
@@ -111,7 +105,7 @@ calidad_tt <- as.data.frame(calidad_tt)
 head(calidad_tt, 10)
 ```
 
-Se pueden notar frecuencias altas para el vino Tipo blanco, y además, frecuencias altas para los vinos de Tonalidad Verdoso y Azulado. Los valores de Calidad en general se concentran principalmente en los valores 5 y 6. 
+Se pueden notar frecuencias altas para el vino Tipo blanco, y además, frecuencias altas para los vinos de Tonalidad Verdoso y Azulado. Los valores de Calidad en general se concentran principalmente en los valores 5 y 6.
 
 ## 2.- Relación entre la calidad del vino y la tonalidad que presenta
 
@@ -131,7 +125,7 @@ Tipo Y Tonaliadad son variables de tipo Char, Calidad es una variable númerica.
 
 Se hace un gráfico ggplot usando un fill para diferenciar las categorias blanco y tinto:
 
-### Tipo: 
+### Tipo:
 
 ```{r}
 ggplot(vinos, aes(x=Calidad, fill=Tipo, color=Tipo)) +
@@ -152,9 +146,9 @@ ggplot(vinos, aes(x=Calidad, fill=Tipo, color=Tipo)) +
   )
 ```
 
-Se puede notar que ambos vinos concentran su calidad entre 5 y 6, con mayor número de frecuencuas para el vino blanco. Es claro que el vino predominante es el vino Tipo Blanco. 
+Se puede notar que ambos vinos concentran su calidad entre 5 y 6, con mayor número de frecuencuas para el vino blanco. Es claro que el vino predominante es el vino Tipo Blanco.
 
-### Tonalidad: 
+### Tonalidad:
 
 ```{r}
 ggplot(vinos, aes(x=Calidad, fill=Tonalidad, color=Tonalidad)) +
@@ -176,8 +170,7 @@ ggplot(vinos, aes(x=Calidad, fill=Tonalidad, color=Tonalidad)) +
   )
 ```
 
-Según el Tipo de Tonalidad, el vino predominante es el verdoso y en segundo lugar el vino Ocre. Los vinos con Tonalidad Azulado, Dorado, Granate y Rojo, presentan frecuencias muy bajas en su Tonalidad. 
-
+Según el Tipo de Tonalidad, el vino predominante es el verdoso y en segundo lugar el vino Ocre. Los vinos con Tonalidad Azulado, Dorado, Granate y Rojo, presentan frecuencias muy bajas en su Tonalidad.
 
 ## 3.- Graduación alcohólica del vino
 
@@ -206,9 +199,7 @@ ggplot(vinos, aes(x=0, y=Alcohol)) +
 
 Con el gráfico de bigotes se puede notar la presencia de algunos datos atípicos, es decir con muy pocas ocurrencias y que marcan vinos con más de 13 en nivel de alcohol. La mediana se ubica en 10.10. Los niveles de alcohol se concentran entre 9.50 y 10.80.
 
-
 ###Gráfico de barras:
-
 
 ```{r}
 ggplot(vinos, aes(x=Alcohol, fill=Tipo, color=Tipo)) +
@@ -257,7 +248,7 @@ qqnorm(vinos$Alcohol, pch = 19, col = "blue")
 qqline(vinos$Alcohol)
 ```
 
-Los datos de la variable Alcohol parecen estar distribuidos de manera normal, sin embargo no puede afirmarse totalmente. En los extremos parecen alejare mucho de la línea qqline. 
+Los datos de la variable Alcohol parecen estar distribuidos de manera normal, sin embargo no puede afirmarse totalmente. En los extremos parecen alejare mucho de la línea qqline.
 
 ## 4.- Precio y graduación alcohólica del vino
 
@@ -293,7 +284,7 @@ pairs(vinos$Alcohol ~ vinos$Precio,
       col = 4)
 ```
 
-En el gráfico se puede notar que los vinos de menor grado de alcohol pueden costar precios altos y bajos, y los de mayor grado de alcohol tambíen tienen precios altos y bajos. No parece existir una tendencia evidente o sólida para afirmar que el precio influye respecto a sus niveles de alcohol. 
+En el gráfico se puede notar que los vinos de menor grado de alcohol pueden costar precios altos y bajos, y los de mayor grado de alcohol tambíen tienen precios altos y bajos. No parece existir una tendencia evidente o sólida para afirmar que el precio influye respecto a sus niveles de alcohol.
 
 ## 5. Relación entre el precio del vino y el valor de la variable calidad
 
@@ -323,9 +314,7 @@ ggplot(precio, aes(x=Precio, fill=Calidad)) +
   )
 ```
 
-
-Claramente se nota que entre mayor calidad de vino, mayor el precio. En promedio un vino de calidad 6 cuesta un poco más de 4.  
-
+Claramente se nota que entre mayor calidad de vino, mayor el precio. En promedio un vino de calidad 6 cuesta un poco más de 4.
 
 ## 7.- Precio medio de los vinos
 
@@ -334,7 +323,7 @@ summary(vinos$Precio)
 mean(vinos$Precio)
 ```
 
-El precio medio de los vinos es de 4.147788 y con una mediana de 4.148. 
+El precio medio de los vinos es de 4.147788 y con una mediana de 4.148.
 
 Se hace la prueba t.test:
 
@@ -346,10 +335,9 @@ t.test(x=vinos$Precio, y = NULL,
 
 ```
 
-Con 95% de confianza se puede asegurar que los valores del precio del vino se ubican entre  4.115024 y 4.180551 Euros. Lo que significa que es inferior a los 4.25 planteados en el interrogante. 
+Con 95% de confianza se puede asegurar que los valores del precio del vino se ubican entre 4.115024 y 4.180551 Euros. Lo que significa que es inferior a los 4.25 planteados en el interrogante.
 
-
-##  8.- Precio medio de los vinos con Tonalidad Verdoso
+## 8.- Precio medio de los vinos con Tonalidad Verdoso
 
 Se seleccionan las variables Calidad y Precio para verificar sus relaciones:
 
@@ -357,6 +345,7 @@ Se seleccionan las variables Calidad y Precio para verificar sus relaciones:
 precio_ver <- filter(vinos, Tonalidad=="Verdoso")
 summary(precio_ver$Precio)
 ```
+
 El precio medio de los vinos de Tonaldad verdoso es de 3.473 Euros. Se platea una prueba t con un 90% de confianza:
 
 ```{r}
@@ -367,11 +356,9 @@ t.test(x=precio_ver$Precio, y = NULL,
 
 ```
 
-Con un 90% de confianza se puede asegurar que el precio del vino de Tonalidad verdoso se ubica entre 3.432355 y 3.514445 Euros. Un poco menos de lo planteado en el interronte. 
-
+Con un 90% de confianza se puede asegurar que el precio del vino de Tonalidad verdoso se ubica entre 3.432355 y 3.514445 Euros. Un poco menos de lo planteado en el interronte.
 
 ## 9.- Graduación alcohólica de los vinos cuya calidad presenta un valor de 8
-
 
 ```{r}
 summary(precio_ver$Alcohol)
@@ -379,7 +366,6 @@ qqnorm(precio_ver$Alcohol)
 qqline(precio_ver$Alcohol)
 
 ```
-
 
 ```{r}
 library(nortest) 
@@ -395,14 +381,12 @@ t.test(precio_ver$Alcohol, alternative='two.sided',
 t.test(precio_ver$Alcohol, alternative='two.sided',
        conf.level=0.95, mu=11.9)
 ```
-El p-value es mucho menor que el nivel de significancia de 5% y 1%. Con un nivel de confianza del 99% 
 
-
+El p-value es mucho menor que el nivel de significancia de 5% y 1%. Con un nivel de confianza del 99%
 
 ## 10.- Comparación de la graduación alcohólica de los vinos cuya calidad presenta un valor de 8 y un valor de 4.
 
 En primer lugar se verifica la homogeneidad de varianzas:
-
 
 ```{r}
 t.test(x=vinos$Alcohol, y = NULL,
@@ -420,7 +404,7 @@ t.test(x=vinos$Alcohol, y = NULL,
 
 ```
 
-Con un intervalo de confianza de 95% se puede afirmar que el rango de graduación alcohólica no varia demasiado, sea con mu de 4 o de 8. 
+Con un intervalo de confianza de 95% se puede afirmar que el rango de graduación alcohólica no varia demasiado, sea con mu de 4 o de 8.
 
 ## 11.- Comprobación de las condiciones de normalidad de la variable precio para la tonalidad Granate
 
@@ -444,9 +428,7 @@ hist(precio_granate$Precio)
 lillie.test(precio_granate$Precio)
 ```
 
-
-Como el p_value es mayor al 5%, por ende no se rechaza la hipotesis nula para el precio del vino de Tonalidad Granate, lo cual significa que los datos tienen un comportamiento normal. 
-
+Como el p_value es mayor al 5%, por ende no se rechaza la hipotesis nula para el precio del vino de Tonalidad Granate, lo cual significa que los datos tienen un comportamiento normal.
 
 ## 12.- Comprobación del cumplimiento de las condiciones de normalidad de la variable precio para la tonalidad Azulado y para la tonalidad Dorado
 
@@ -469,16 +451,13 @@ qqline(precio_azulado$Precio)
 t.test(precio_azulado$Precio)
 ```
 
-
 ```{r}
 lillie.test(precio_azulado$Precio)
 ```
 
-Como el p_value es menor al 5%, por ende se rechaza la hipotesis nula para el precio del vino de Tonalidad Azulado, lo cual significa que no se asemeja a una distribución normal. 
-
+Como el p_value es menor al 5%, por ende se rechaza la hipotesis nula para el precio del vino de Tonalidad Azulado, lo cual significa que no se asemeja a una distribución normal.
 
 Se hace la prueba de normalidad (DORADO):
-
 
 ```{r}
 precio_dorado <- select(vinos, Precio, Tonalidad)
@@ -486,23 +465,20 @@ precio_dorado <- filter(precio_dorado, Tonalidad=="Dorado")
 head(precio_dorado, 20)
 ```
 
-
 ```{r}
 qqnorm(precio_dorado$Precio)
 qqline(precio_dorado$Precio)
 hist(precio_dorado$Precio)
 ```
 
-
 ```{r}
 t.test(precio_dorado$Precio)
 ```
-
 
 ```{r}
 lillie.test(precio_azulado$Precio)
 ```
 
-Como el p_value es menor al 5%, por ende se rechaza la hipotesis nula para el precio del vino de Tonalidad Dorado, lo cual significa que no se asemeja a una distribución normal, aunque tiene una similitud que puede resultar engañosa. 
+Como el p_value es menor al 5%, por ende se rechaza la hipotesis nula para el precio del vino de Tonalidad Dorado, lo cual significa que no se asemeja a una distribución normal, aunque tiene una similitud que puede resultar engañosa.
 
 ![](vinos.jpg)

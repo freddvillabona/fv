@@ -50,6 +50,12 @@
     ]
   },
   {
+    "listing": "/ca.html",
+    "items": [
+      "/ca/d/index.html"
+    ]
+  },
+  {
     "listing": "/book.html",
     "items": [
       "/book/aborto clandestino/index.html",
@@ -58,16 +64,6 @@
       "/book/visitas/index.html",
       "/book/roma/index.html",
       "/book/n1/index.html"
-    ]
-  },
-  {
-    "listing": "/av.html",
-    "items": []
-  },
-  {
-    "listing": "/ca.html",
-    "items": [
-      "/ca/d/index.html"
     ]
   }
 ]
