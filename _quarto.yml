@@ -5,7 +5,6 @@ project:
     - "files/logo.png"
   render:
     - "*.qmd"
-    - "*.Rmd"
     - "*.md"
     - "!README.md"
     - "!LICENSE.md"
